@@ -1,0 +1,255 @@
+{
+  "folder": "SportsOutdoor",
+  "slug": "sports-outdoor",
+  "brand": "PACEFIELD",
+  "niche": "Sports & outdoors",
+  "slogan": "Out there starts here.",
+  "line": "Equipment that keeps up, wherever you go.",
+  "about": "Pacefield is a fictional outdoor and training shop built for movement, curiosity, and a little more time outside.",
+  "tone": "bold",
+  "colors": [
+    "#eff2e9",
+    "#172c24",
+    "#d2f04b",
+    "#dfe7d4"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Running",
+      "slug": "running",
+      "image": "/media/category-0.svg",
+      "description": "Explore our running edit."
+    },
+    {
+      "name": "Training",
+      "slug": "training",
+      "image": "/media/category-1.svg",
+      "description": "Explore our training edit."
+    },
+    {
+      "name": "Camping",
+      "slug": "camping",
+      "image": "/media/category-2.svg",
+      "description": "Explore our camping edit."
+    },
+    {
+      "name": "Cycling",
+      "slug": "cycling",
+      "image": "/media/category-3.svg",
+      "description": "Explore our cycling edit."
+    },
+    {
+      "name": "Equipment",
+      "slug": "equipment",
+      "image": "/media/category-4.svg",
+      "description": "Explore our equipment edit."
+    },
+    {
+      "name": "Recovery",
+      "slug": "recovery",
+      "image": "/media/category-5.svg",
+      "description": "Explore our recovery edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Distance Running Shoe",
+      "slug": "distance-running-shoe",
+      "category": "running",
+      "price": 139,
+      "oldPrice": 167,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered distance running shoe for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "All-Terrain Trail Shoe",
+      "slug": "all-terrain-trail-shoe",
+      "category": "running",
+      "price": 154,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered all-terrain trail shoe for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Training Grip Set",
+      "slug": "training-grip-set",
+      "category": "training",
+      "price": 28,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered training grip set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Performance Duffel",
+      "slug": "performance-duffel",
+      "category": "training",
+      "price": 59,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered performance duffel for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Two-Person Trail Tent",
+      "slug": "two-person-trail-tent",
+      "category": "camping",
+      "price": 229,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered two-person trail tent for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Day Hike Pack",
+      "slug": "day-hike-pack",
+      "category": "camping",
+      "price": 89,
+      "oldPrice": 107,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered day hike pack for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cycling Jersey",
+      "slug": "cycling-jersey",
+      "category": "cycling",
+      "price": 74,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered cycling jersey for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Ride Bottle Pair",
+      "slug": "ride-bottle-pair",
+      "category": "cycling",
+      "price": 24,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered ride bottle pair for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Adjustable Kettlebell",
+      "slug": "adjustable-kettlebell",
+      "category": "equipment",
+      "price": 119,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered adjustable kettlebell for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Jump Rope Pro",
+      "slug": "jump-rope-pro",
+      "category": "equipment",
+      "price": 19,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered jump rope pro for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Recovery Foam Roller",
+      "slug": "recovery-foam-roller",
+      "category": "recovery",
+      "price": 34,
+      "oldPrice": 41,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered recovery foam roller for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Compression Sleeve",
+      "slug": "compression-sleeve",
+      "category": "recovery",
+      "price": 26,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered compression sleeve for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
