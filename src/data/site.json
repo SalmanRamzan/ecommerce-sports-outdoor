@@ -18,37 +18,37 @@
     {
       "name": "Running",
       "slug": "running",
-      "image": "/media/category-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "Explore our running edit."
     },
     {
       "name": "Training",
       "slug": "training",
-      "image": "/media/category-1.svg",
+      "image": "/media/edit-1.webp",
       "description": "Explore our training edit."
     },
     {
       "name": "Camping",
       "slug": "camping",
-      "image": "/media/category-2.svg",
+      "image": "/media/edit-2.webp",
       "description": "Explore our camping edit."
     },
     {
       "name": "Cycling",
       "slug": "cycling",
-      "image": "/media/category-3.svg",
+      "image": "/media/edit-3.webp",
       "description": "Explore our cycling edit."
     },
     {
       "name": "Equipment",
       "slug": "equipment",
-      "image": "/media/category-4.svg",
+      "image": "/media/edit-4.webp",
       "description": "Explore our equipment edit."
     },
     {
       "name": "Recovery",
       "slug": "recovery",
-      "image": "/media/category-5.svg",
+      "image": "/media/edit-5.webp",
       "description": "Explore our recovery edit."
     }
   ],
@@ -60,7 +60,7 @@
       "price": 139,
       "oldPrice": 167,
       "badge": "Best seller",
-      "image": "/media/product-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered distance running shoe for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -75,7 +75,7 @@
       "price": 154,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-1.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered all-terrain trail shoe for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -90,7 +90,7 @@
       "price": 28,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-2.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered training grip set for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 59,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-3.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered performance duffel for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -120,7 +120,7 @@
       "price": 229,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-4.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered two-person trail tent for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 89,
       "oldPrice": 107,
       "badge": "Best seller",
-      "image": "/media/product-5.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered day hike pack for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -150,7 +150,7 @@
       "price": 74,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-6.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered cycling jersey for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 24,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/product-7.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered ride bottle pair for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -180,7 +180,7 @@
       "price": 119,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-8.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered adjustable kettlebell for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 19,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-9.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered jump rope pro for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -210,7 +210,7 @@
       "price": 34,
       "oldPrice": 41,
       "badge": "Best seller",
-      "image": "/media/product-10.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered recovery foam roller for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 26,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-11.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered compression sleeve for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",

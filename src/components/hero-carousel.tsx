@@ -20,19 +20,19 @@ export function HeroCarousel() {
   }, []);
   const slide = slides[active];
   return (
-    <section className="relative min-h-[600px] overflow-hidden bg-[var(--brand-ink)] text-white sm:min-h-[680px]" aria-label="Featured collections" aria-roledescription="carousel">
-      <Image src={slide.image} alt={slide.kicker + " collection"} fill priority sizes="100vw" className="object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-black/5" />
-      <div className="relative mx-auto flex min-h-[600px] max-w-7xl items-center px-5 py-24 sm:min-h-[680px] sm:px-8 lg:px-10">
+    <section className="relative min-h-[640px] overflow-hidden bg-[var(--brand-ink)] text-white sm:min-h-[700px]" aria-label="Featured collections" aria-roledescription="carousel">
+      {active === 0 ? <><Image src={slide.image} alt={slide.kicker + " collection"} fill priority sizes="100vw" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/10" /></> : <><div className="absolute inset-y-0 right-0 w-full sm:w-[56%]"><Image src={slide.image} alt={slide.kicker + " collection"} fill sizes="(max-width: 640px) 100vw, 56vw" className="object-cover" /></div><div className="absolute inset-0 bg-gradient-to-r from-[var(--brand-ink)] via-[var(--brand-ink)]/95 to-[var(--brand-ink)]/20" /></>}
+      <div className="relative mx-auto flex min-h-[640px] max-w-7xl items-center px-5 py-28 sm:min-h-[700px] sm:px-8 lg:px-10">
         <div className="max-w-2xl">
-          <p className="text-sm font-medium tracking-wide text-white/80">{slide.kicker}</p>
-          <h1 className="display-type mt-6 text-5xl leading-[1.05] sm:text-7xl lg:text-8xl">{slide.title}</h1>
-          <p className="mt-7 max-w-md text-base leading-7 text-white/85 sm:text-lg">{slide.body}</p>
-          <Button render={<Link href={slide.href} />} size="lg" className="mt-9 rounded-none bg-white px-7 text-[var(--brand-ink)] hover:bg-white/85">
+          <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[.22em] text-white/80"><span className="h-px w-7 bg-white/70" /> {slide.kicker}</p>
+          <h1 className="display-type mt-7 text-6xl leading-[.98] sm:text-8xl lg:text-[7rem]">{slide.title}</h1>
+          <p className="mt-8 max-w-md text-base leading-7 text-white/85 sm:text-lg">{slide.body}</p>
+          <Button render={<Link href={slide.href} />} size="lg" className="mt-10 h-13 rounded-none bg-white px-8 text-[var(--brand-ink)] hover:bg-white/85">
             {slide.cta}<ArrowRight className="ml-2 size-4" />
           </Button>
         </div>
       </div>
+      <div className="pointer-events-none absolute bottom-7 left-1/2 hidden -translate-x-1/2 text-[10px] font-semibold uppercase tracking-[.25em] text-white/70 md:block">A collection for curious living</div>
       <div className="absolute bottom-7 left-5 flex items-center gap-3 sm:left-8 lg:left-[max(2.5rem,calc((100vw-80rem)/2))]">
         {slides.map((item,index) => <button key={item.title} onClick={() => setActive(index)} aria-label={"Go to slide " + (index+1)} aria-current={index===active} className={"h-1 rounded-full transition-all " + (index===active ? "w-12 bg-white" : "w-6 bg-white/45")} />)}
       </div>

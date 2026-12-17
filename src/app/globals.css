@@ -3,6 +3,11 @@
 @import "shadcn/tailwind.css";
 @plugin "daisyui" { themes: false; }
 
+@font-face { font-family: "DM Sans"; src: url('/fonts/dm-sans.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url('/fonts/instrument-serif.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url('/fonts/fraunces.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url('/fonts/space-grotesk.woff2') format('woff2'); font-display: swap; }
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -130,13 +135,17 @@
   }
 }
 html { scroll-behavior: smooth; }
-body { font-family: Arial, Helvetica, sans-serif; }
+body { font-family: "DM Sans", Arial, sans-serif; }
 ::selection { background: var(--brand-accent); color: white; }
-.display-type { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.045em; }
-.brand-mark { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.04em; }
+.display-type { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; letter-spacing: -.045em; }
+.brand-mark { font-family: "Instrument Serif", Georgia, serif; letter-spacing: -.04em; }
 [data-tone="tech"] .display-type, [data-tone="tech"] .brand-mark,
-[data-tone="bold"] .display-type, [data-tone="bold"] .brand-mark { font-family: Arial, Helvetica, sans-serif; font-weight: 800; letter-spacing: -.065em; }
-[data-tone="playful"] .display-type, [data-tone="playful"] .brand-mark { font-family: Arial, Helvetica, sans-serif; font-weight: 750; letter-spacing: -.05em; }
+[data-tone="bold"] .display-type, [data-tone="bold"] .brand-mark { font-family: "Space Grotesk", Arial, sans-serif; font-weight: 700; letter-spacing: -.065em; }
+[data-tone="playful"] .display-type, [data-tone="playful"] .brand-mark,
+[data-tone="fresh"] .display-type, [data-tone="fresh"] .brand-mark { font-family: "Fraunces", Georgia, serif; font-weight: 550; letter-spacing: -.05em; }
+.product-media img { transition: transform .55s cubic-bezier(.2,.7,.2,1); }
+.product-media:hover img { transform: scale(1.045); }
+@media (prefers-reduced-motion: reduce) { .product-media img { transition: none; } .product-media:hover img { transform: none; } }
 .announcement { background: var(--brand-ink); color: var(--brand-paper); }
 .footer-surface { background: var(--brand-ink); }
 .newsletter-panel { background: var(--brand-soft); }

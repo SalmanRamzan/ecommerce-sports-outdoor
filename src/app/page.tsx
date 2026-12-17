@@ -18,14 +18,15 @@ export default function Home() {
   return (
     <main>
       <HeroCarousel />
-      <div className="border-b border-current/10 py-7">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-12 gap-y-3 px-5 text-center text-xs font-semibold tracking-[.13em] opacity-55 sm:justify-between sm:px-8">
-          {categories.slice(0, 5).map((category) => <span key={category.slug}>{category.name}</span>)}
+      <div className="border-b border-current/10 py-6">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-10 gap-y-3 px-5 text-center text-[11px] font-semibold uppercase tracking-[.18em] opacity-60 sm:justify-between sm:px-8">
+          <span>Discover the collection</span><span className="hidden h-px flex-1 bg-current/20 md:block" />
+          {categories.slice(0, 4).map((category) => <Link href={'/category/' + category.slug} key={category.slug} className="transition-opacity hover:opacity-55">{category.name}</Link>)}
         </div>
       </div>
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-5">
-          <div><p className="text-sm font-medium opacity-60">Discover {store.brand}</p><h2 className="display-type mt-2 text-4xl sm:text-6xl">Shop by category</h2></div>
+          <div><p className="text-xs font-semibold uppercase tracking-[.18em] opacity-60">Discover {store.brand}</p><h2 className="display-type mt-3 text-5xl sm:text-6xl">Find your next favourite.</h2></div>
           <Link href="/shop" className="flex items-center gap-2 border-b border-current pb-1 text-sm font-medium">Shop all <ArrowRight className="size-4" /></Link>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -34,7 +35,7 @@ export default function Home() {
               <Image src={category.image} alt={category.name + " sample category artwork"} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white sm:bottom-7 sm:left-7 sm:right-7">
-                <div><p className="text-xs opacity-85">Explore the edit</p><h3 className="display-type mt-1 text-3xl sm:text-4xl">{category.name}</h3></div>
+                <div><p className="text-xs font-semibold uppercase tracking-[.16em] opacity-85">Explore the edit · {products.filter((product) => product.category === category.slug).length} pieces</p><h3 className="display-type mt-2 text-3xl sm:text-4xl">{category.name}</h3></div>
                 <span className="grid size-10 place-items-center rounded-full border border-white/60"><ArrowRight className="size-5" /></span>
               </div>
             </div>
@@ -44,10 +45,21 @@ export default function Home() {
       <section className="border-y border-current/10 bg-white/55 py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mb-10 flex flex-wrap items-end justify-between gap-5">
-            <div><p className="text-sm font-medium opacity-60">The edit</p><h2 className="display-type mt-2 text-4xl sm:text-6xl">Popular right now</h2></div>
+            <div><p className="text-xs font-semibold uppercase tracking-[.18em] opacity-60">The {store.brand} edit</p><h2 className="display-type mt-3 text-5xl sm:text-6xl">Objects worth a closer look.</h2></div>
             <Link href="/shop" className="flex items-center gap-2 border-b border-current pb-1 text-sm font-medium">See the whole shop <ArrowRight className="size-4" /></Link>
           </div>
           <ProductGrid items={products} limit={8} />
+        </div>
+      </section>
+      <section className="bg-[var(--brand-ink)] text-[var(--brand-paper)]">
+        <div className="mx-auto grid max-w-7xl lg:grid-cols-2">
+          <div className="relative min-h-[380px] overflow-hidden lg:min-h-[560px]"><Image src={categories[4].image} alt={categories[4].name + " collection"} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" /></div>
+          <div className="flex flex-col justify-center px-7 py-16 sm:px-12 lg:px-20">
+            <p className="text-xs font-semibold uppercase tracking-[.2em] opacity-65">The collection / 0{5}</p>
+            <h2 className="display-type mt-6 max-w-lg text-5xl leading-[1.03] sm:text-7xl">A closer look at {categories[4].name.toLowerCase()}.</h2>
+            <p className="mt-7 max-w-md text-base leading-8 opacity-75">{categories[4].description} Discover a focused selection, chosen to make the everyday more considered.</p>
+            <Link href={'/category/' + categories[4].slug} className="mt-9 inline-flex min-h-11 w-fit items-center gap-3 border-b border-current pb-1 text-sm font-semibold">Explore {categories[4].name} <ArrowRight className="size-4" /></Link>
+          </div>
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:items-center lg:gap-20 lg:px-10 lg:py-28">
@@ -55,8 +67,8 @@ export default function Home() {
           <Image src={categories[2].image} alt={store.brand + " collection artwork"} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
         </div>
         <div>
-          <p className="text-sm font-medium opacity-60">A little about us</p>
-          <h2 className="display-type mt-3 text-4xl leading-tight sm:text-6xl">More meaning in the everyday.</h2>
+          <p className="text-xs font-semibold uppercase tracking-[.18em] opacity-60">The story behind {store.brand}</p>
+          <h2 className="display-type mt-3 text-5xl leading-tight sm:text-6xl">A point of view, thoughtfully made.</h2>
           <p className="mt-7 max-w-lg text-base leading-8 opacity-70">{store.about}</p>
           <p className="mt-4 max-w-lg text-sm leading-7 opacity-60">This is a sample storefront. The products and stories are presented to show how a niche shop can feel and work online.</p>
           <Button render={<Link href="/about" />} variant="outline" className="mt-8 rounded-none border-current/30 bg-transparent px-7">Our story <ArrowRight className="ml-2 size-4" /></Button>
