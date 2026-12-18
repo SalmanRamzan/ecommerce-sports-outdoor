@@ -13,6 +13,7 @@ const links = [
   { href: "/shop", label: "Shop all" },
   { href: "/about", label: "Our story" },
   { href: "/contact", label: "Contact" },
+  { href: "/admin", label: "Admin demo" },
 ];
 export function SiteHeader() {
   const cart = useCart();
@@ -65,7 +66,7 @@ export function SiteHeader() {
 export function SiteFooter() {
   const groups = [
     { heading: "Shop", links: [["All products","/shop"], ...store.categories.slice(0,3).map((c) => [c.name,"/category/"+c.slug])] },
-    { heading: "Explore", links: [["Our story","/about"],["Contact","/contact"],["Wishlist","/wishlist"],["Your cart","/cart"]] },
+    { heading: "Explore", links: [["Our story","/about"],["Contact","/contact"],["Wishlist","/wishlist"],["Your cart","/cart"],["Admin demo","/admin"]] },
     { heading: "Help", links: [["Shipping","/legal/shipping"],["Returns","/legal/returns"],["Terms","/legal/terms"],["Privacy","/legal/privacy"]] },
   ];
   return (

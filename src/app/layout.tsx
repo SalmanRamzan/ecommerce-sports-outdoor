@@ -1,7 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 import type { Metadata } from "next";
 import { store } from "@/lib/store";
-import { SiteFooter, SiteHeader, BackToTop } from "@/components/site-chrome";
+import { SiteFrame } from "@/components/site-frame";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -20,10 +20,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-theme="light" data-tone={store.tone} style={theme}>
       <body className="min-h-screen bg-[var(--brand-paper)] text-[var(--brand-ink)]">
-        <SiteHeader />
-        {children}
-        <SiteFooter />
-        <BackToTop />
+        <SiteFrame>{children}</SiteFrame>
       </body>
     </html>
   );
