@@ -12,6 +12,7 @@ import { useCart, useWishlist } from "@/lib/cart";
 const links = [
   { href: "/shop", label: "Shop all" },
   { href: "/collections", label: "Collections" },
+  { href: "/product-finder", label: "Find your fit" },
   { href: "/new-arrivals", label: "New arrivals" },
   { href: "/sale", label: "Sale" },
   { href: "/about", label: "Our story" },
@@ -70,8 +71,8 @@ export function SiteHeader() {
 export function SiteFooter() {
   const groups = [
     { heading: "Shop", links: [["All products","/shop"],["Collections","/collections"],["New arrivals","/new-arrivals"],["Sale edit","/sale"],["Featured favourites","/best-sellers"],["Gift ideas","/gifts"]] },
-    { heading: "Explore", links: [["Our story","/about"],["Journal","/journal"],["Recently viewed","/recently-viewed"],["Compare","/compare"],["Wishlist","/wishlist"],["Admin demo","/admin"]] },
-    { heading: "Help", links: [["Contact","/contact"],["FAQs","/faq"],["Shipping","/legal/shipping"],["Returns","/legal/returns"],["Terms","/legal/terms"],["Privacy","/legal/privacy"]] },
+    { heading: "Explore", links: [["Our story","/about"],["Product finder","/product-finder"],["Journal","/journal"],["Recently viewed","/recently-viewed"],["Compare","/compare"],["Wishlist","/wishlist"],["Admin demo","/admin"]] },
+    { heading: "Help", links: [["Help center","/help"],["Contact","/contact"],["FAQs","/faq"],["Shipping","/legal/shipping"],["Returns","/legal/returns"],["Terms","/legal/terms"],["Privacy","/legal/privacy"]] },
   ];
   return (
     <footer className="footer-surface mt-24 text-white">
