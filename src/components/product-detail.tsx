@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, Heart, Minus, Plus, ShoppingBag } from "lucide-react";
@@ -9,11 +9,14 @@ import { Button } from "@/components/ui/button";
 import { addToCart, toggleWishlist, useWishlist } from "@/lib/cart";
 import { categories, money, type Product, store } from "@/lib/store";
 import { ProductGrid } from "@/components/catalog";
+import { recordRecent, toggleCompare, useCompare } from "@/lib/discovery";
 
 export function ProductDetail({ product, related }: { product: Product; related: Product[] }) {
   const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
   const wished = useWishlist().includes(product.slug);
+  const compared = useCompare().includes(product.slug);
+  useEffect(() => { recordRecent(product.slug); }, [product.slug]);
   const category = categories.find((item) => item.slug === product.category);
   return (
     <main>
@@ -44,6 +47,8 @@ export function ProductDetail({ product, related }: { product: Product; related:
             <Button onClick={() => {addToCart(product.slug, quantity);setAdded(true);window.setTimeout(() => setAdded(false),1800);}} className="h-13 flex-1 rounded-none bg-[var(--brand-ink)] text-white hover:opacity-80"><ShoppingBag className="mr-2 size-4" />{added ? "Added to bag" : "Add to bag"}</Button>
             <Button onClick={() => toggleWishlist(product.slug)} variant="outline" className="h-13 w-13 rounded-none border-current/20 bg-transparent" aria-label={wished ? "Remove from wishlist" : "Add to wishlist"}><Heart className={"size-5 "+(wished?"fill-current":"")} /></Button>
           </div>
+          <button type="button" onClick={() => toggleCompare(product.slug)} className="mt-4 min-h-10 text-sm font-medium underline underline-offset-4" aria-pressed={compared}>{compared ? "Remove from comparison" : "Add to comparison"}</button>
+          <Link href="/compare" className="ml-5 inline-flex min-h-10 items-center text-sm opacity-65 hover:opacity-100">View comparison</Link>
           <div className="mt-10 divide-y divide-current/15 border-y border-current/15">
             <details className="py-5" open><summary className="cursor-pointer text-sm font-semibold">Product details</summary><ul className="mt-4 list-inside list-disc space-y-2 text-sm leading-6 opacity-65">{product.details.map((item) => <li key={item}>{item}</li>)}</ul></details>
             <details className="py-5"><summary className="cursor-pointer text-sm font-semibold">Shipping & returns</summary><p className="mt-4 text-sm leading-6 opacity-65">This demo does not ship products. See the <Link href="/legal/shipping" className="underline">sample shipping page</Link> for the intended policy layout.</p></details>

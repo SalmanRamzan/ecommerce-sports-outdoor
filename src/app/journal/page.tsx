@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { categories, store } from "@/lib/store";
+export const metadata: Metadata = { title: "Journal" };
+export default function Page() { return <main className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-10 lg:py-24"><h1 className="display-type text-6xl sm:text-8xl">Notes from {store.brand}.</h1><p className="mt-5 max-w-xl text-base leading-7 opacity-70">Short collection notes and inspiration from this concept shop.</p><div className="mt-12 grid gap-8 md:grid-cols-3">{categories.slice(0, 3).map((category) => <article key={category.slug}><Link href={`/category/${category.slug}`} className="group block"><div className="relative aspect-[4/3] overflow-hidden bg-[var(--brand-soft)]"><Image src={category.image} alt={category.name} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-105" /></div><p className="mt-5 text-xs font-semibold uppercase tracking-[.16em] opacity-55">Collection notes</p><h2 className="display-type mt-2 text-3xl">Inside {category.name}</h2><p className="mt-3 text-sm leading-6 opacity-70">{category.description} See how this edit comes together.</p><span className="mt-4 inline-flex min-h-10 items-center gap-2 text-sm font-semibold">Explore the collection <ArrowRight className="size-4" /></span></Link></article>)}</div></main>; }

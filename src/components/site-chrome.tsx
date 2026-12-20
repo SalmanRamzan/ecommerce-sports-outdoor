@@ -11,9 +11,10 @@ import { useCart, useWishlist } from "@/lib/cart";
 
 const links = [
   { href: "/shop", label: "Shop all" },
+  { href: "/collections", label: "Collections" },
+  { href: "/new-arrivals", label: "New arrivals" },
+  { href: "/sale", label: "Sale" },
   { href: "/about", label: "Our story" },
-  { href: "/contact", label: "Contact" },
-  { href: "/admin", label: "Admin demo" },
 ];
 export function SiteHeader() {
   const cart = useCart();
@@ -34,6 +35,8 @@ export function SiteHeader() {
                 <nav className="mt-10 flex flex-col gap-5 text-xl">
                   <Link href="/" className="hover:opacity-60">Home</Link>
                   {links.map((link) => <Link key={link.href} href={link.href} className="hover:opacity-60">{link.label}</Link>)}
+                  <Link href="/contact" className="hover:opacity-60">Contact</Link>
+                  <Link href="/admin" className="hover:opacity-60">Admin demo</Link>
                   <Link href="/auth/login" className="hover:opacity-60">Account</Link>
                 </nav>
               </SheetContent>
@@ -45,10 +48,11 @@ export function SiteHeader() {
             <Link href="/auth/login" className="hover:opacity-55">Account</Link>
           </nav>
           <div className="flex items-center gap-1 sm:gap-3">
-            <form action="/shop" className="hidden items-center gap-2 border-b border-current/20 xl:flex">
+            <form action="/search" className="hidden items-center gap-2 border-b border-current/20 xl:flex">
               <Search className="size-4" aria-hidden />
               <Input name="q" aria-label="Search products" placeholder="Search the edit" className="h-9 w-32 border-0 bg-transparent px-0 shadow-none focus-visible:ring-0" />
             </form>
+            <Link href="/search" className="rounded-full p-2 hover:bg-black/5 xl:hidden" aria-label="Search products"><Search className="size-5" /></Link>
             <Link href="/wishlist" className="relative rounded-full p-2 hover:bg-black/5" aria-label={"Wishlist with " + wish.length + " items"}>
               <Heart className="size-5" />
               {wish.length > 0 && <span className="count-dot">{wish.length}</span>}
@@ -65,9 +69,9 @@ export function SiteHeader() {
 }
 export function SiteFooter() {
   const groups = [
-    { heading: "Shop", links: [["All products","/shop"], ...store.categories.slice(0,3).map((c) => [c.name,"/category/"+c.slug])] },
-    { heading: "Explore", links: [["Our story","/about"],["Contact","/contact"],["Wishlist","/wishlist"],["Your cart","/cart"],["Admin demo","/admin"]] },
-    { heading: "Help", links: [["Shipping","/legal/shipping"],["Returns","/legal/returns"],["Terms","/legal/terms"],["Privacy","/legal/privacy"]] },
+    { heading: "Shop", links: [["All products","/shop"],["Collections","/collections"],["New arrivals","/new-arrivals"],["Sale edit","/sale"],["Featured favourites","/best-sellers"],["Gift ideas","/gifts"]] },
+    { heading: "Explore", links: [["Our story","/about"],["Journal","/journal"],["Recently viewed","/recently-viewed"],["Compare","/compare"],["Wishlist","/wishlist"],["Admin demo","/admin"]] },
+    { heading: "Help", links: [["Contact","/contact"],["FAQs","/faq"],["Shipping","/legal/shipping"],["Returns","/legal/returns"],["Terms","/legal/terms"],["Privacy","/legal/privacy"]] },
   ];
   return (
     <footer className="footer-surface mt-24 text-white">

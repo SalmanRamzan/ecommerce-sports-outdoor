@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { store } from "@/lib/store";
+export const metadata: Metadata = { title: "FAQs" };
+export default function Page() { return <main className="mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[.75fr_1.25fr] lg:gap-20 lg:px-10 lg:py-24"><div><h1 className="display-type text-6xl sm:text-7xl">Questions, answered.</h1><p className="mt-5 text-base leading-7 opacity-70">A quick guide to exploring this sample shop. Need something else? <Link href="/contact" className="underline underline-offset-4">Contact us</Link>.</p></div><div className="divide-y divide-current/15 border-y border-current/15">{store.faq.map((item,index) => <div key={item.q} className="collapse collapse-arrow rounded-none"><input type="radio" name="faq-page" defaultChecked={index===0} aria-label={item.q} /><div className="collapse-title pr-12 text-base font-semibold">{item.q}</div><div className="collapse-content text-sm leading-7 opacity-70">{item.a}</div></div>)}</div></main>; }

@@ -10,6 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { addToCart, toggleWishlist, useWishlist } from "@/lib/cart";
+import { toggleCompare, useCompare } from "@/lib/discovery";
 import { categories, money, products, type Product } from "@/lib/store";
 
 const priceCeiling = Math.ceil(Math.max(...products.map((item) => item.price)) / 25) * 25;
@@ -17,6 +18,7 @@ type Sort = "featured" | "price-asc" | "price-desc" | "name" | "savings";
 
 function ProductCard({ product, onQuickView }: { product: Product; onQuickView: (product: Product) => void }) {
   const wished = useWishlist().includes(product.slug);
+  const compared = useCompare().includes(product.slug);
   const [added, setAdded] = useState(false);
   return <article className="group min-w-0">
     <div className="product-media relative aspect-[4/5] overflow-hidden bg-[var(--brand-soft)]">
@@ -35,6 +37,7 @@ function ProductCard({ product, onQuickView }: { product: Product; onQuickView: 
         <Button onClick={() => { addToCart(product.slug); setAdded(true); window.setTimeout(() => setAdded(false), 1800); }} variant="outline" className="h-11 min-w-0 rounded-none border-current/25 bg-transparent px-2 text-xs font-semibold hover:bg-[var(--brand-ink)] hover:text-[var(--brand-paper)] sm:text-sm"><ShoppingBag className="mr-1 size-4" /> {added ? "Added to bag" : "Add to bag"}</Button>
         <Button onClick={() => onQuickView(product)} variant="outline" className="h-11 rounded-none border-current/25 bg-transparent px-3 text-xs sm:hidden" aria-label={`Quick view ${product.name}`}>View</Button>
       </div>
+      <button type="button" onClick={() => toggleCompare(product.slug)} aria-pressed={compared} className="mt-2 min-h-9 text-xs font-medium underline underline-offset-4">{compared ? "Remove from compare" : "Add to compare"}</button>
     </div>
   </article>;
 }

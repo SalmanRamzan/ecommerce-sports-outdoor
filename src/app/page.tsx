@@ -24,6 +24,13 @@ export default function Home() {
           {categories.slice(0, 4).map((category) => <Link href={'/category/' + category.slug} key={category.slug} className="transition-opacity hover:opacity-55">{category.name}</Link>)}
         </div>
       </div>
+      <section className="mx-auto grid max-w-7xl gap-3 px-5 pt-10 sm:grid-cols-3 sm:px-8 lg:px-10">
+        {[
+          { href: "/new-arrivals", eyebrow: "Just added", title: "New arrivals", image: categories[0].image },
+          { href: "/best-sellers", eyebrow: "The edit", title: "Featured picks", image: categories[1].image },
+          { href: "/gifts", eyebrow: "Worth giving", title: "Gift ideas", image: categories[3].image },
+        ].map((edit) => <Link key={edit.href} href={edit.href} className="group relative min-h-52 overflow-hidden bg-[var(--brand-soft)] text-white sm:min-h-60"><Image src={edit.image} alt="" fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-105" /><div className="absolute inset-0 bg-gradient-to-t from-black/65 to-black/5" /><div className="absolute inset-x-5 bottom-5 flex items-end justify-between"><div><p className="text-xs font-semibold uppercase tracking-[.16em] opacity-85">{edit.eyebrow}</p><h2 className="display-type mt-2 text-3xl">{edit.title}</h2></div><ArrowRight className="size-5" /></div></Link>)}
+      </section>
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
         <div className="mb-10 flex flex-wrap items-end justify-between gap-5">
           <div><p className="text-xs font-semibold uppercase tracking-[.18em] opacity-60">Discover {store.brand}</p><h2 className="display-type mt-3 text-5xl sm:text-6xl">Find your next favourite.</h2></div>
